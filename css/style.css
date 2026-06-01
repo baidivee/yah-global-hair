@@ -1,0 +1,65 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+}
+
+.hero {
+  min-height: 90vh;
+  background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+  url('https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1600&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+}
+
+.card img {
+  height: 350px;
+  object-fit: cover;
+}
+
+.card {
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.cta-section {
+  background: #111;
+}
+
+footer a:hover {
+  text-decoration: underline !important;
+}
+
+.btn {
+  border-radius: 50px;
+  padding: 12px 28px;
+  font-weight: 500;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+}
+
+@media(max-width:768px) {
+  .hero {
+    min-height: 75vh;
+  }
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .hero .lead {
+    font-size: 1rem;
+  }
+  .btn-lg {
+    padding: 10px 20px;
+    font-size: 1rem;
+  }
+}
